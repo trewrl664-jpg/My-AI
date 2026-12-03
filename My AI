@@ -1,0 +1,9 @@
+cd ~/bot
+git config --global credential.helper store
+printf "venv/\n__pycache__/\n.env\n" > .gitignore
+git init
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/ТВОЙ_НИК/My-AI.git
+git push -u origin main
